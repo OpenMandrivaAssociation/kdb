@@ -15,6 +15,7 @@ License:	LGPLv2+
 Group:		System/Libraries
 BuildRequires:	cmake(ECM)
 BuildRequires:	extra-cmake-modules-plasma5
+BuildRequires:	cmake(Qt5LinguistTools)
 BuildRequires:	cmake(Qt5Core)
 BuildRequires:	cmake(Qt5Gui)
 BuildRequires:	cmake(Qt5Widgets)
