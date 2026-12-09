@@ -9,6 +9,8 @@ Release:	6
 Source0:	http://download.kde.org/stable/kdb/src/%{name}-%{version}.tar.xz
 Patch0:		kdb-3.2.0-postgresql-12.patch
 Patch1:		kdb-3.2.0-dont-reference-nonexistant-pkgconfig-files.patch
+# CMake 4 no longer allows CMP0059 OLD.
+Patch2:		kdb-3.2.0-cmake-cmp0059.patch
 Summary:	Database connectivity and creation framework
 URL:		https://community.kde.org/KDb/About_KDb
 License:	LGPLv2+
